@@ -1,0 +1,8 @@
+.localappdata*
+*node_modules*
+.npm-cache
+.tmp
+uploads
+*.wav
+*.lock
+.env
